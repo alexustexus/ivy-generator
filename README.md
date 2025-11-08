@@ -94,7 +94,7 @@ ivy_generator_controller/
 
 🙏 Credits
 
-- Developed by [YOUR NAME / STUDIO NAME]  
+- Developed by [HyperSpace Academy]  
 - Geometry Nodes inspired by Blender community experiments  
 - Material shading system: fully procedural, powered by the `BagaLeaf` node group
 
